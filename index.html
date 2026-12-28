@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style.css?v=11" />
   </head>
   <body data-bs-spy="scroll" data-bs-target="#mynavbar">
     
@@ -72,38 +72,38 @@
         </p>
         <div data-aos="fade-up" data-aos-delay="300" class="d-flex justify-content-center gap-4 mt-5 flex-wrap">
           <a href="#projects" class="cyber-button primary">View Projects</a>
-          <a href="Amaar_Yasser_CV-FrontEnd.docx" download class="cyber-button"><i class="fa-solid fa-download me-2"></i>Download CV</a>
+          <a href="Amaar_Yasser_CV.pdf" download="Amaar_Yasser_CV.pdf" type="application/pdf" class="cyber-button"><i class="fa-solid fa-download me-2"></i>Download CV</a>
           <a href="#contact" class="cyber-button">Initiate Contact</a>
         </div>
       </div>
     </section>
 
     <!-- Stats Section -->
-    <section class="py-5 bg-cyber-dark border-top border-bottom" style="border-color: rgba(0,243,255,0.1) !important;">
+    <section class="stats-section py-5 bg-cyber-dark border-top border-bottom" style="border-color: rgba(0,243,255,0.1) !important;">
       <div class="container">
-        <div class="row g-4 text-center">
+        <div class="row g-3 g-md-4 text-center">
           <div class="col-6 col-md-3" data-aos="zoom-in">
-            <div class="cyber-card p-4">
-              <div class="fs-1 fw-bold orbitron text-cyber-cyan neon-text-cyan mb-2">1+</div>
-              <div class="orbitron text-cyber-pink tracking-widest fs-7">Years of Experience</div>
+            <div class="cyber-card stat-card">
+              <div class="stat-number orbitron text-cyber-cyan neon-text-cyan">Fresh</div>
+              <div class="stat-label orbitron text-cyber-pink"><span>Graduate</span></div>
             </div>
           </div>
           <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
-            <div class="cyber-card p-4">
-              <div class="fs-1 fw-bold orbitron text-cyber-cyan neon-text-cyan mb-2">15+</div>
-              <div class="orbitron text-cyber-pink tracking-widest fs-7">Total Projects</div>
+            <div class="cyber-card stat-card">
+              <div class="stat-number orbitron text-cyber-cyan neon-text-cyan">15+</div>
+              <div class="stat-label orbitron text-cyber-pink"><span>Total Projects</span></div>
             </div>
           </div>
           <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
-            <div class="cyber-card p-4">
-              <div class="fs-1 fw-bold orbitron text-cyber-cyan neon-text-cyan mb-2">1</div>
-              <div class="orbitron text-cyber-pink tracking-widest fs-7">Client Projects</div>
+            <div class="cyber-card stat-card">
+              <div class="stat-number orbitron text-cyber-cyan neon-text-cyan">1</div>
+              <div class="stat-label orbitron text-cyber-pink"><span>Client Project</span></div>
             </div>
           </div>
           <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
-            <div class="cyber-card p-4">
-              <div class="fs-1 fw-bold orbitron text-cyber-cyan neon-text-cyan mb-2">soon</div>
-              <div class="orbitron text-cyber-pink tracking-widest fs-7">Countries Served</div>
+            <div class="cyber-card stat-card">
+              <div class="stat-number stat-number-compact orbitron text-cyber-cyan neon-text-cyan">RTL + LTR</div>
+              <div class="stat-label orbitron text-cyber-pink"><span>Arabic / English</span></div>
             </div>
           </div>
         </div>
@@ -174,14 +174,25 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">AI Platform</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">CasaMood</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
-                  <span class="badge-cyber">React</span>
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
+                  <span class="badge-cyber">React 19</span>
+                  <span class="badge-cyber">TypeScript</span>
                   <span class="badge-cyber">Vite</span>
                   <span class="badge-cyber">Tailwind CSS</span>
-                  <span class="badge-cyber">Axios</span>
                   <span class="badge-cyber">Three.js</span>
+                  <span class="badge-cyber">TanStack Query</span>
+                  <span class="badge-cyber">Transformers.js</span>
+                  <span class="badge-cyber">ONNX</span>
+                  <span class="badge-cyber">Web Worker</span>
+                  <span class="badge-cyber">React Router</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">AI-powered interior design platform with furniture detection, JWT authentication, vendor registration, and a React admin dashboard.</p>
+                <p class="text-muted project-desc mb-3">AI interior platform running Transformers.js + ONNX in a Web Worker — 2D room in, live furniture quotes out.</p>
+                <ul class="project-details">
+                  <li>2D room upload with in-browser AI furniture detection</li>
+                  <li>Live EGP pricing + PDF catalog export</li>
+                  <li>3D room viewer, designer &amp; vendor dashboards</li>
+                </ul>
               </div>
             </div>
           </div>
@@ -199,11 +210,46 @@
         <p class="text-muted fs-7 mb-5" data-aos="fade-right">Ranked from strongest to lightest — full apps, advanced 3D work, client builds, then landing pages.</p>
 
         <div class="row g-4">
-          <!-- 02 · VELO -->
+          <!-- 02 · Circle -->
           <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
                 <span class="project-rank">02</span>
+                <a href="https://circle-brown-nine.vercel.app/" target="_blank" rel="noopener">
+                  <img src="imgs/circle.webp" width="800" height="500" loading="lazy" decoding="async" alt="Circle Social Media App">
+                </a>
+                <div class="project-overlay">
+                  <a href="https://circle-brown-nine.vercel.app/" target="_blank" rel="noopener" class="cyber-button primary px-3 py-2 text-decoration-none text-white">LIVE DEMO</a>
+                </div>
+              </div>
+              <div class="p-4 flex-grow-1">
+                <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Social Media App</span>
+                <h4 class="orbitron fw-bold text-white mb-3 fs-5">Circle</h4>
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
+                  <span class="badge-cyber">React 19</span>
+                  <span class="badge-cyber">TypeScript</span>
+                  <span class="badge-cyber">Vite</span>
+                  <span class="badge-cyber">Tailwind CSS</span>
+                  <span class="badge-cyber">HeroUI</span>
+                  <span class="badge-cyber">TanStack Query</span>
+                  <span class="badge-cyber">React Router</span>
+                  <span class="badge-cyber">Framer Motion</span>
+                </div>
+                <p class="text-muted project-desc mb-3">Social media app with posts, profiles, and a bilingual feed.</p>
+                <ul class="project-details">
+                  <li>Posts, comments, likes &amp; notifications</li>
+                  <li>Profiles, settings &amp; suggested friends</li>
+                  <li>English/Arabic UI, dark mode &amp; Zod forms</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <!-- 03 · VELO -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
+              <div class="project-img-wrapper">
+                <span class="project-rank">03</span>
                 <a href="https://amaaryasser247.github.io/velo-store/" target="_blank" rel="noopener">
                   <img src="imgs/velo.webp" width="800" height="500" loading="lazy" decoding="async" alt="VELO Sneaker Storefront">
                 </a>
@@ -214,22 +260,30 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">E-Commerce Storefront</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">VELO</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">React 19</span>
                   <span class="badge-cyber">TypeScript</span>
+                  <span class="badge-cyber">Vite</span>
                   <span class="badge-cyber">Tailwind CSS</span>
-                  <span class="badge-cyber">GSAP</span>
                   <span class="badge-cyber">React Router</span>
+                  <span class="badge-cyber">GSAP</span>
+                  <span class="badge-cyber">i18next</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">A full React 19 + TypeScript sneaker storefront with cart and wishlist state, routing, GSAP animations, and English/Arabic support.</p>
+                <p class="text-muted project-desc mb-3">Sneaker storefront demo with a full browse-to-order flow.</p>
+                <ul class="project-details">
+                  <li>Search, filters &amp; URL-synced sorting</li>
+                  <li>Product pages, wishlist, bag &amp; demo checkout</li>
+                  <li>Demo accounts, dark mode, English/Arabic</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 03 · 3D Portfolio -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <!-- 04 · 3D Portfolio -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">03</span>
+                <span class="project-rank">04</span>
                 <a href="https://amaaryasser247.github.io/3d-portfolio/" target="_blank" rel="noopener">
                   <img src="imgs/portfolio3d.webp" width="800" height="500" loading="lazy" decoding="async" alt="Amaar 3D Portfolio">
                 </a>
@@ -240,22 +294,29 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Interactive Portfolio</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">3D Portfolio</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">React</span>
                   <span class="badge-cyber">TypeScript</span>
                   <span class="badge-cyber">Vite</span>
                   <span class="badge-cyber">Tailwind CSS</span>
                   <span class="badge-cyber">Framer Motion</span>
+                  <span class="badge-cyber">Lucide React</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">An animated 3D portfolio with immersive scroll interactions, smooth motion, and fully responsive layouts.</p>
+                <p class="text-muted project-desc mb-3">Dark animated portfolio with a playful 3D feel.</p>
+                <ul class="project-details">
+                  <li>Animated hero, magnetic buttons, marquee</li>
+                  <li>About, services &amp; selected projects</li>
+                  <li>Contact section + auto GitHub Pages deploy</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 04 · iPhone 17 Pro Max Clone -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <!-- 05 · iPhone 17 Pro Max Clone -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">04</span>
+                <span class="project-rank">05</span>
                 <a href="https://iphone17promax-clone.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/iphone17.webp" width="800" height="500" loading="lazy" decoding="async" alt="iPhone 17 Pro Max Clone">
                 </a>
@@ -266,22 +327,30 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Clone Project</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">iPhone 17 Pro Max Clone</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">React</span>
-                  <span class="badge-cyber">TypeScript</span>
+                  <span class="badge-cyber">JavaScript</span>
+                  <span class="badge-cyber">Vite</span>
                   <span class="badge-cyber">Tailwind CSS</span>
-                  <span class="badge-cyber">GSAP</span>
                   <span class="badge-cyber">Three.js</span>
+                  <span class="badge-cyber">React Three Fiber</span>
+                  <span class="badge-cyber">GSAP</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">A responsive Apple-style product landing page with scroll animations and an interactive 3D phone model.</p>
+                <p class="text-muted project-desc mb-3">Apple-style iPhone 17 Pro Max page with GSAP motion and 3D.</p>
+                <ul class="project-details">
+                  <li>Scroll-driven GSAP highlights &amp; video carousel</li>
+                  <li>Interactive 3D phone with color switching</li>
+                  <li>Model links &amp; feature sections</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 05 · MrWood -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <!-- 06 · MrWood -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
             <div class="cyber-card cyber-card-pink p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">05</span>
+                <span class="project-rank">06</span>
                 <a href="https://mrwood-eta.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/mrwood.webp" width="800" height="500" loading="lazy" decoding="async" alt="MrWood Client Website">
                 </a>
@@ -292,20 +361,28 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Client Website</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">MrWood</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">React</span>
                   <span class="badge-cyber">Vite</span>
-                  <span class="badge-cyber">CSS</span>
+                  <span class="badge-cyber">Tailwind CSS</span>
+                  <span class="badge-cyber">React Router</span>
+                  <span class="badge-cyber">Framer Motion</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">Handcrafted wooden doors and woodworking showcase built for a real client, with English/Arabic support.</p>
+                <p class="text-muted project-desc mb-3">Bilingual showroom website for a real woodworking workshop.</p>
+                <ul class="project-details">
+                  <li>35 door designs with style filters</li>
+                  <li>Before &amp; After showcase + brand story</li>
+                  <li>English/Arabic switch &amp; WhatsApp inquiries</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 06 · DJI Mavic 4 Pro Drone -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <!-- 07 · DJI Mavic 4 Pro Drone -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">06</span>
+                <span class="project-rank">07</span>
                 <a href="https://dji-mavic-4-drone-assign3.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/drone.webp" width="800" height="500" loading="lazy" decoding="async" alt="DJI Mavic 4 Pro Drone Product Page">
                 </a>
@@ -316,20 +393,25 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Product Page</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">DJI Mavic 4 Pro Drone</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">HTML</span>
                   <span class="badge-cyber">CSS</span>
-                  <span class="badge-cyber">JS</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">A polished product landing page for the DJI Mavic 4 Pro with specs, reviews, and related products.</p>
+                <p class="text-muted project-desc mb-3">Static product page for the DJI Mavic 4 Pro drone.</p>
+                <ul class="project-details">
+                  <li>Pricing, discount badge &amp; stock status</li>
+                  <li>Specs, reviews &amp; related products</li>
+                  <li>Accessory add-ons &amp; responsive layout</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 07 · ContactHub -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <!-- 08 · ContactHub -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">07</span>
+                <span class="project-rank">08</span>
                 <a href="https://contact-hub-2ii5.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/contact-hub.webp" width="800" height="500" loading="lazy" decoding="async" alt="ContactHub Contact Manager">
                 </a>
@@ -340,20 +422,28 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Web App</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">ContactHub</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">HTML</span>
                   <span class="badge-cyber">CSS</span>
-                  <span class="badge-cyber">JS</span>
+                  <span class="badge-cyber">Bootstrap</span>
+                  <span class="badge-cyber">JavaScript</span>
+                  <span class="badge-cyber">SweetAlert2</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">Smart contact manager to add, search, edit, and organize contacts with favorites and emergency groups.</p>
+                <p class="text-muted project-desc mb-3">Contact manager that saves and organizes contacts in the browser.</p>
+                <ul class="project-details">
+                  <li>Add, edit &amp; delete contacts via modals</li>
+                  <li>Live search, favorites &amp; emergency groups</li>
+                  <li>localStorage persistence &amp; live dashboard counts</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 08 · What's For Dinner -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <!-- 09 · What's For Dinner -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">08</span>
+                <span class="project-rank">09</span>
                 <a href="https://what-s-for-dinner-rho.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/whats-for-dinner.webp" width="800" height="500" loading="lazy" decoding="async" alt="What's For Dinner Recipe App">
                 </a>
@@ -364,20 +454,28 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Recipe App</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">What's For Dinner</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">HTML</span>
+                  <span class="badge-cyber">CSS</span>
                   <span class="badge-cyber">Bootstrap</span>
-                  <span class="badge-cyber">JS</span>
+                  <span class="badge-cyber">JavaScript</span>
+                  <span class="badge-cyber">Font Awesome</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">Daily meal inspiration app with recipes, nutrition details, and saved favorites.</p>
+                <p class="text-muted project-desc mb-3">Random recipe picker with full meal details and nutrition.</p>
+                <ul class="project-details">
+                  <li>10 built-in recipes, one-click shuffle</li>
+                  <li>Ingredients, instructions &amp; nutrition tabs</li>
+                  <li>Chef's tips &amp; responsive Bootstrap layout</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 09 · Mudabbir Financial -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <!-- 10 · Mudabbir Financial -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">09</span>
+                <span class="project-rank">10</span>
                 <a href="https://mudabbir-financial-dashboard-azure.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/mudabbir.webp" width="800" height="500" loading="lazy" decoding="async" alt="Mudabbir Financial Dashboard">
                 </a>
@@ -388,20 +486,25 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Dashboard</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">Mudabbir Financial</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">HTML</span>
                   <span class="badge-cyber">CSS</span>
-                  <span class="badge-cyber">JS</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">A detailed Arabic-first financial dashboard with transactions, budgets, savings goals, and analytics.</p>
+                <p class="text-muted project-desc mb-3">Arabic RTL financial dashboard UI with dense data tables.</p>
+                <ul class="project-details">
+                  <li>Balance, income &amp; expense overview cards</li>
+                  <li>Transactions table with EGP amounts</li>
+                  <li>Budgets, bills, payment methods &amp; activity</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 10 · Elite Homes -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <!-- 11 · Elite Homes -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">10</span>
+                <span class="project-rank">11</span>
                 <a href="https://elite-homes-theta.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/elite-homes.webp" width="800" height="500" loading="lazy" decoding="async" alt="Elite Homes Real Estate Website">
                 </a>
@@ -412,20 +515,27 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Real Estate</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">Elite Homes</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">HTML</span>
                   <span class="badge-cyber">CSS</span>
-                  <span class="badge-cyber">JS</span>
+                  <span class="badge-cyber">Bootstrap</span>
+                  <span class="badge-cyber">Font Awesome</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">Premium real estate showcase with property search filters, listings, and market stats.</p>
+                <p class="text-muted project-desc mb-3">Real-estate landing page with property search and listings.</p>
+                <ul class="project-details">
+                  <li>Property search panel &amp; featured listings</li>
+                  <li>Services, guides &amp; market stats</li>
+                  <li>Testimonials, FAQ accordion &amp; contact form</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 11 · GAMESARENA -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <!-- 12 · GAMESARENA -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">11</span>
+                <span class="project-rank">12</span>
                 <a href="https://gamesarena-assign-6.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/gamesarena.webp" width="800" height="500" loading="lazy" decoding="async" alt="GameArena eSports Landing Page">
                 </a>
@@ -436,19 +546,27 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Gaming Landing</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">GAMESARENA</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">HTML</span>
                   <span class="badge-cyber">CSS</span>
+                  <span class="badge-cyber">Bootstrap</span>
+                  <span class="badge-cyber">Font Awesome</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">A bold eSports landing page with tournaments, games, and team sections.</p>
+                <p class="text-muted project-desc mb-3">eSports landing page for a competitive gaming community.</p>
+                <ul class="project-details">
+                  <li>Hero with CTAs &amp; active-players stat</li>
+                  <li>Games showcase &amp; services grid</li>
+                  <li>Team roster, contact &amp; community sections</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 12 · The UX Review -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <!-- 13 · The UX Review -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">12</span>
+                <span class="project-rank">13</span>
                 <a href="https://assign4-the-ux-review.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/ux-review.webp" width="800" height="500" loading="lazy" decoding="async" alt="The UX Review Editorial Landing Page">
                 </a>
@@ -459,19 +577,25 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">UI/UX</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">The UX Review</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">HTML</span>
                   <span class="badge-cyber">CSS</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">A brutalist editorial landing page showcasing bold typography and layout skills.</p>
+                <p class="text-muted project-desc mb-3">Brutalist editorial page for a fictional design publication.</p>
+                <ul class="project-details">
+                  <li>Bold hero with subscribe &amp; intro CTAs</li>
+                  <li>Latest articles, trending list &amp; categories</li>
+                  <li>Authors, testimonials &amp; newsletter sign-up</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 13 · Kerri Assign -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <!-- 14 · Kerri Assign -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">13</span>
+                <span class="project-rank">14</span>
                 <a href="https://kerri-assign.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/kerri-assign.webp" width="800" height="500" loading="lazy" decoding="async" alt="Kerri Portfolio Template">
                 </a>
@@ -482,20 +606,27 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Portfolio Template</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">Kerri Assign</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">HTML</span>
                   <span class="badge-cyber">CSS</span>
-                  <span class="badge-cyber">JS</span>
+                  <span class="badge-cyber">Bootstrap</span>
+                  <span class="badge-cyber">Font Awesome</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">A personal portfolio template with a typing effect, smooth animations, and a clean dark layout.</p>
+                <p class="text-muted project-desc mb-3">One-page freelancer portfolio template built with Bootstrap.</p>
+                <ul class="project-details">
+                  <li>Hero, CV download, about &amp; testimonials</li>
+                  <li>Filterable work grid with Bootstrap tabs</li>
+                  <li>Blog, contact form &amp; responsive layout</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 14 · FitCore Gym -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <!-- 15 · FitCore Gym -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">14</span>
+                <span class="project-rank">15</span>
                 <a href="https://gymlandingpage1.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/gym.webp" width="800" height="500" loading="lazy" decoding="async" alt="FitCore Gym Landing Page">
                 </a>
@@ -506,19 +637,25 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Landing Page</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">FitCore Gym</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
                   <span class="badge-cyber">HTML</span>
                   <span class="badge-cyber">CSS</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">A fitness and gym landing page with programs, trainers, and membership sections.</p>
+                <p class="text-muted project-desc mb-3">Premium gym landing page with a conversion-focused layout.</p>
+                <ul class="project-details">
+                  <li>Hero CTAs &amp; key gym stats</li>
+                  <li>Benefits, classes &amp; recovery zone</li>
+                  <li>Member testimonials &amp; responsive layout</li>
+                </ul>
               </div>
             </div>
           </div>
-          <!-- 15 · Simple Coffee Listing -->
-          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <!-- 16 · Simple Coffee Listing -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
             <div class="cyber-card p-0 overflow-hidden h-100 d-flex flex-column">
               <div class="project-img-wrapper">
-                <span class="project-rank">15</span>
+                <span class="project-rank">16</span>
                 <a href="https://simple-coffee-listing-one-opal.vercel.app/" target="_blank" rel="noopener">
                   <img src="imgs/coffee-listing.webp" width="800" height="500" loading="lazy" decoding="async" alt="Simple Coffee Listing Page">
                 </a>
@@ -529,12 +666,18 @@
               <div class="p-4 flex-grow-1">
                 <span class="orbitron text-cyber-pink fs-7 tracking-widest mb-2 d-block">Listing Page</span>
                 <h4 class="orbitron fw-bold text-white mb-3 fs-5">Simple Coffee Listing</h4>
-                <div class="d-flex flex-wrap gap-2 mb-3">
-                  <span class="badge-cyber">HTML</span>
-                  <span class="badge-cyber">CSS</span>
-                  <span class="badge-cyber">JS</span>
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                  <span class="orbitron project-tech-label">Tech</span>
+                  <span class="badge-cyber">React 19</span>
+                  <span class="badge-cyber">Vite</span>
+                  <span class="badge-cyber">Tailwind CSS</span>
                 </div>
-                <p class="text-muted fs-7 mb-0">A minimal coffee listing layout with product cards, ratings, and availability filters.</p>
+                <p class="text-muted project-desc mb-3">Coffee listing UI with product cards and availability filters.</p>
+                <ul class="project-details">
+                  <li>Product cards with price, rating &amp; votes</li>
+                  <li>All Products / Available Now filter tabs</li>
+                  <li>Popular badge &amp; sold-out state</li>
+                </ul>
               </div>
             </div>
           </div>
@@ -545,41 +688,10 @@
     <!-- Contact Section -->
     <section id="contact" class="py-5 bg-cyber-dark border-top" style="border-color: rgba(0,243,255,0.1) !important;">
       <div class="container py-5">
-        <div class="row g-5">
-          <div class="col-lg-5" data-aos="fade-right">
-            <h3 class="orbitron text-cyber-cyan fw-bold fs-1 mb-4" style="text-shadow: 0 0 10px rgba(0,243,255,0.5);">TRANSMIT_SIGNAL</h3>
-            <p class="text-muted mb-5">Ready to start a new operation? Send your coordinates and I will respond shortly.</p>
-            
-            <ul class="list-unstyled d-flex flex-column gap-4">
-              <li class="d-flex align-items-center gap-3">
-                <div style="width: 8px; height: 8px; background-color: var(--cyber-pink); flex-shrink: 0;"></div>
-                <a href="mailto:amaaryasser88@gmail.com" class="text-decoration-none text-cyber-cyan orbitron tracking-widest fs-7 hover-pink transition-all">EMAIL: <span class="text-cyber-pink text-lowercase">amaaryasser88@gmail.com</span></a>
-              </li>
-              <li class="d-flex align-items-center gap-3">
-                <div style="width: 8px; height: 8px; background-color: var(--cyber-pink); flex-shrink: 0;"></div>
-                <a href="https://github.com/amaaryasser247" target="_blank" class="text-decoration-none text-cyber-cyan orbitron tracking-widest fs-7 hover-pink transition-all">GITHUB: <span class="text-cyber-pink text-lowercase">/amaaryasser247</span></a>
-              </li>
-              <li class="d-flex align-items-center gap-3">
-                <div style="width: 8px; height: 8px; background-color: var(--cyber-pink); flex-shrink: 0;"></div>
-                <a href="https://wa.me/201280320487" target="_blank" class="text-decoration-none text-cyber-cyan orbitron tracking-widest fs-7 hover-pink transition-all">WHATSAPP: <span class="text-cyber-pink">+201280320487</span></a>
-              </li>
-              <li class="d-flex align-items-center gap-3">
-                <div style="width: 8px; height: 8px; background-color: var(--cyber-pink); flex-shrink: 0;"></div>
-                <a href="https://www.linkedin.com/in/amaar-yasser-bb9632284" target="_blank" class="text-decoration-none text-cyber-cyan orbitron tracking-widest fs-7 hover-pink transition-all">LINKEDIN: <span class="text-cyber-pink text-lowercase">amaar-yasser-bb9632284</span></a>
-              </li>
-              <li class="d-flex align-items-center gap-3">
-                <div style="width: 8px; height: 8px; background-color: var(--cyber-pink); flex-shrink: 0;"></div>
-                <a href="https://www.facebook.com/share/1EHS3ptYVw/" target="_blank" class="text-decoration-none text-cyber-cyan orbitron tracking-widest fs-7 hover-pink transition-all">FACEBOOK: <span class="text-cyber-pink">AMAAR YASSER</span></a>
-              </li>
-              <li class="d-flex align-items-center gap-3">
-                <div style="width: 8px; height: 8px; background-color: var(--cyber-pink); flex-shrink: 0;"></div>
-                <a href="https://www.instagram.com/dev_amaaryasser?igsi=MThpdTdrZ2w5bDZzaA==" target="_blank" class="text-decoration-none text-cyber-cyan orbitron tracking-widest fs-7 hover-pink transition-all">INSTAGRAM: <span class="text-cyber-pink">@DEV_AMAARYASSER</span></a>
-              </li>
-            </ul>
-          </div>
-          
+        <div class="row justify-content-center">
           <div class="col-lg-7" data-aos="fade-left">
-            <form id="whatsappForm" class="d-flex flex-column gap-4 w-100 mx-auto" style="max-width: 500px; margin-right: 0 !important;">
+            <p class="contact-intro"><span class="text-cyber-cyan fw-semibold">Want to get in touch?</span> Send me a message below and I'll get back to you shortly.</p>
+            <form id="whatsappForm" class="d-flex flex-column gap-4 w-100 mx-auto" style="max-width: 500px;">
               <div class="form-group">
                 <label class="orbitron text-cyber-cyan fs-8 tracking-widest mb-2" style="font-size: 0.7rem;">INPUT_NAME</label>
                 <input type="text" id="waName" class="form-control cyber-input-alt p-3" placeholder="John Doe" required>
@@ -605,12 +717,25 @@
         <p class="text-muted orbitron tracking-widest mb-4" style="font-size: 0.65rem; opacity: 0.5; text-transform: uppercase;">
           DESIGNED & Developed BY AMAAR YASSER // VERSION 4.0.2 // &copy; 2026
         </p>
-        <div class="d-flex gap-4">
-          <a href="https://github.com/amaaryasser247" target="_blank" class="text-muted hover-pink transition-all fs-5"><i class="fa-brands fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/amaar-yasser-bb9632284" target="_blank" class="text-muted hover-pink transition-all fs-5"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://wa.me/201280320487" target="_blank" class="text-muted hover-pink transition-all fs-5"><i class="fa-brands fa-whatsapp"></i></a>
-          <a href="https://www.facebook.com/share/1EHS3ptYVw/" target="_blank" class="text-muted hover-pink transition-all fs-5"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/dev_amaaryasser?igsi=MThpdTdrZ2w5bDZzaA==" target="_blank" class="text-muted hover-pink transition-all fs-5"><i class="fa-brands fa-instagram"></i></a>
+        <div class="contact-socials footer-socials">
+          <a href="mailto:amaaryasser88@gmail.com" class="contact-social" aria-label="Email" title="Email">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+          <a href="https://github.com/amaaryasser247" target="_blank" rel="noopener noreferrer" class="contact-social" aria-label="GitHub" title="GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/201280320487" target="_blank" rel="noopener noreferrer" class="contact-social" aria-label="WhatsApp" title="WhatsApp">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/amaar-yasser-bb9632284" target="_blank" rel="noopener noreferrer" class="contact-social" aria-label="LinkedIn" title="LinkedIn">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.facebook.com/share/1EHS3ptYVw/" target="_blank" rel="noopener noreferrer" class="contact-social" aria-label="Facebook" title="Facebook">
+            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.instagram.com/amaar_yasser7/" target="_blank" rel="noopener noreferrer" class="contact-social" aria-label="Instagram" title="Instagram">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
         </div>
       </div>
     </footer>
